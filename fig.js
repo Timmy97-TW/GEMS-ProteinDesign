@@ -837,7 +837,7 @@
         h = head([T({ en: '#', zh: '#' }), T({ en: 'Stage', zh: '階段' }), T({ en: 'Detail', zh: '內容' })]);
         rows = sp.data.stages.map(function (s, i) {
           return '<tr><td>' + (i + 1) + '</td><td>' + esc(T(s.label)) + '</td><td>' + esc(T(s.sub || '')) +
-            ((s.items || []).length ? ' — ' + s.items.map(function (x) { return esc(T(x)); }).join('; ') : '') + '</td></tr>';
+            ((s.items || []).length ? ' · ' + s.items.map(function (x) { return esc(T(x)); }).join('; ') : '') + '</td></tr>';
         }).join('');
         break;
       default: return '';

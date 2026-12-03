@@ -18,8 +18,8 @@
           zh: '蛋白質設計在==幾何==上變得非常好，而 2026 年是它發現自己對==其餘一切==所知甚少的那一年。'
         }) + '</h1>' +
         '<p class="lede">' + h.md({
-          en: 'An academic history, technology-trend analysis and state-of-the-art map of computational protein design, from Pauling\'s α-helix in 1951 to the week this page was written. Eleven chapters, ' + NREF + ' sourced references, and a deliberate discipline: every claim labelled peer-reviewed, preprint, company claim or press, and every number read as an upper bound unless someone independent measured it.',
-          zh: '一份關於計算蛋白質設計的學術史、技術趨勢分析與技術現狀地圖，從 1951 年 Pauling 的 α 螺旋，到本頁撰寫的那一週。十一章、' + NREF + ' 筆有出處的參考資料，以及一項刻意的紀律：每個主張都標註為同儕審查、預印本、公司宣稱或媒體；而每個數字除非有獨立第三方量測過，都讀成上界。'
+          en: 'An academic history, technology-trend analysis and state-of-the-art map of computational protein design, from Pauling\'s α-helix in 1951 to the week this page was written. Eleven chapters, ' + NREF + ' sourced references, and one rule throughout: every claim labelled peer-reviewed, preprint, company claim or press, and every number read as an upper bound unless someone independent measured it.',
+          zh: '一份關於計算蛋白質設計的學術史、技術趨勢分析與技術現狀地圖，從 1951 年 Pauling 的 α 螺旋，到本頁撰寫的那一週。十一章、' + NREF + ' 筆有出處的參考資料，以及一條貫穿全文的規則：每個主張都標註為同儕審查、預印本、公司宣稱或媒體；而每個數字除非有獨立第三方量測過，都讀成上界。'
         }) + '</p>' +
         h.stats([
           { v: '75', l: { en: 'Years covered, 1951 to 2026', zh: '涵蓋年數，1951 至 2026' } },
@@ -35,15 +35,15 @@
       out += h.sec({
         id: 'o-what',
         kick: { en: 'What this is', zh: '這是什麼' },
-        h2: { en: 'A reference, not a claim', zh: '一份參考資料，不是一項主張' },
+        h2: { en: 'What this site reports, and what it does not', zh: '本站報告什麼、不報告什麼' },
         body:
           h.cards([
             {
               chips: [{ t: { en: 'what it is', zh: '它是什麼' }, k: 'g' }],
               h: { en: 'A literature review with its sources attached', zh: '一份附上出處的文獻回顧' },
               p: {
-                en: 'Everything here is secondary analysis of published work, assembled so that a student team can orient itself in a field that moves faster than its textbooks. Where this report makes a judgement rather than reporting a measurement — maturity scores, severity scores, feasibility scores — the criteria are printed beside it so you can disagree precisely.',
-                zh: '這裡的全部內容都是對已發表研究的二次分析，目的是讓一支學生團隊能在一個比教科書更新得更快的領域裡找到方位。凡本報告是在做判斷而非報告量測——成熟度評分、嚴重度評分、可行性評分——判準都印在旁邊，方便你精確地不同意。'
+                en: 'Everything here is secondary analysis of published work, assembled so that a student team can orient itself in a field that moves faster than its textbooks. Where this report makes a judgement rather than reporting a measurement (maturity, severity and feasibility scores), the criteria are printed beside it so you can disagree precisely.',
+                zh: '這裡的全部內容都是對已發表研究的二次分析，目的是讓一支學生團隊能在一個比教科書更新得更快的領域裡找到方位。凡本報告是在做判斷而非報告量測（成熟度、嚴重度、可行性評分），判準都印在旁邊，方便你精確地不同意。'
               }
             },
             {
@@ -89,8 +89,8 @@
               chips: [{ t: '2', k: 'b' }, { t: { en: 'Bottlenecks', zh: '瓶頸' }, k: 'r' }],
               h: { en: 'The filters everyone uses measure 0.60–0.72 AUC against reality', zh: '大家都在用的篩選器，相對現實只有 0.60–0.72 AUC' },
               p: {
-                en: 'In the only peer-reviewed, developer-independent test — 614 designs from 11 published studies — confidence metrics reached ROC AUC of only 0.60–0.72, combining them gave **no** improvement, and "many failed designs scored better on confidence metrics than successful ones". On binders, the reliability curve **inverts above 0.6**: designs predicted at 70–80% bound 28% of the time.',
-                zh: '在唯一一次經同儕審查、且由開發者以外團隊執行的檢驗中——11 篇已發表研究的 614 個設計——信賴度指標的 ROC AUC 只有 0.60–0.72，把它們合併**沒有**改善，而且「許多失敗的設計在信賴度指標上的分數高於成功的設計」。在結合蛋白上，可靠度曲線在 **0.6 以上反轉**：被預測為 70–80% 的設計實際只有 28% 結合。'
+                en: 'In the only peer-reviewed, developer-independent test (614 designs from 11 published studies), confidence metrics reached ROC AUC of only 0.60–0.72, combining them gave **no** improvement, and "many failed designs scored better on confidence metrics than successful ones". On binders, the reliability curve **inverts above 0.6**: designs predicted at 70–80% bound 28% of the time.',
+                zh: '在唯一一次經同儕審查、且由開發者以外團隊執行的檢驗中（11 篇已發表研究的 614 個設計），信賴度指標的 ROC AUC 只有 0.60–0.72，把它們合併**沒有**改善，而且「許多失敗的設計在信賴度指標上的分數高於成功的設計」。在結合蛋白上，可靠度曲線在 **0.6 以上反轉**：被預測為 70–80% 的設計實際只有 28% 結合。'
               },
               foot: { en: '→ [Bottlenecks](#bottlenecks)', zh: '→ [瓶頸分析](#bottlenecks)' }
             },
@@ -98,8 +98,8 @@
               chips: [{ t: '3', k: 'b' }, { t: { en: '2024–2026', zh: '逐年演進' }, k: 'v' }],
               h: { en: 'Compute stopped being the barrier. Testing is now the whole cost.', zh: '運算不再是障礙。測試現在是全部的成本。' },
               p: {
-                en: 'A complete agentic binder campaign fell from roughly 2,500 GPU-hours (about $10,000) per target to about **$150 of compute in under a year** — while outsourced experimental testing runs **$150–250 per design** and synthetic DNA is **at least 80%** of characterisation cost. Compute for a whole campaign now costs about the same as testing one design.',
-                zh: '一場完整的代理式結合蛋白活動，從每個標的約 2,500 個 GPU 小時（約 10,000 美元）降到**不到一年後約 150 美元的運算成本**——而委外實驗測試是**每個設計 150–250 美元**，合成 DNA 佔表徵成本**至少 80%**。整場活動的運算成本，現在大約等於測試一個設計。'
+                en: 'A complete agentic binder campaign fell from roughly 2,500 GPU-hours (about $10,000) per target to about **$150 of compute in under a year**, while outsourced experimental testing runs **$150–250 per design** and synthetic DNA is **at least 80%** of characterisation cost. Compute for a whole campaign now costs about the same as testing one design.',
+                zh: '一場完整的代理式結合蛋白活動，從每個標的約 2,500 個 GPU 小時（約 10,000 美元）降到**不到一年後約 150 美元的運算成本**，而委外實驗測試是**每個設計 150–250 美元**，合成 DNA 佔表徵成本**至少 80%**。整場活動的運算成本，現在大約等於測試一個設計。'
               },
               foot: { en: '→ [2024–2026](#years)', zh: '→ [逐年演進](#years)' }
             },
@@ -107,8 +107,8 @@
               chips: [{ t: '4', k: 'b' }, { t: { en: 'Chronicle', zh: '編年史' }, k: 'g' }],
               h: { en: 'Deep learning is the fifth hinge, not the first', zh: '深度學習是第五個轉折，不是第一個' },
               p: {
-                en: 'The popular account starts in 2021. The real sequence is: Anfinsen made design well-posed (1973), dead-end elimination made it computable (1992), Harbury made the backbone a variable (1998), Rosetta made prediction and design one problem (2003), Koga & Baker made it design for *foldability* (2012), cheap DNA made a 6% hit rate productive (2017) — and only then did a predictor become a generator (2020).',
-                zh: '流行的敘事從 2021 年開始。真正的順序是：Anfinsen 讓設計成為定義明確的問題（1973）、死端消除法讓它可計算（1992）、Harbury 讓主鏈成為變數（1998）、Rosetta 讓預測與設計變成同一個問題（2003）、Koga 與 Baker 讓它改為為*可摺疊性*而設計（2012）、便宜的 DNA 讓 6% 命中率變得有生產力（2017）——然後才輪到預測器變成生成器（2020）。'
+                en: 'The popular account starts in 2021. The real sequence is: Anfinsen made design well-posed (1973), dead-end elimination made it computable (1992), Harbury made the backbone a variable (1998), Rosetta made prediction and design one problem (2003), Koga & Baker made it design for *foldability* (2012), cheap DNA made a 6% hit rate productive (2017). Only then did a predictor become a generator (2020).',
+                zh: '流行的敘事從 2021 年開始。真正的順序是：Anfinsen 讓設計成為定義明確的問題（1973）、死端消除法讓它可計算（1992）、Harbury 讓主鏈成為變數（1998）、Rosetta 讓預測與設計變成同一個問題（2003）、Koga 與 Baker 讓它改為為*可摺疊性*而設計（2012）、便宜的 DNA 讓 6% 命中率變得有生產力（2017）；然後才輪到預測器變成生成器（2020）。'
               },
               foot: { en: '→ [Chronicle](#chronicle)', zh: '→ [編年史](#chronicle)' }
             },
@@ -123,7 +123,7 @@
             },
             {
               chips: [{ t: '6', k: 'b' }, { t: { en: 'GEMS', zh: 'GEMS' }, k: 'a' }],
-              h: { en: 'The most valuable gaps are the ones nobody is paid to fill', zh: '最有價值的缺口，是沒人領錢去填的那些' },
+              h: { en: 'The gaps worth filling are the ones nobody is paid to fill', zh: '值得填的缺口，是沒人領錢去填的那些' },
               p: {
                 en: 'A decade of published de novo monomer design produced **614** openly characterised designs, because the record systematically omits failures. **65%** of failures are insolubility and aggregation, which no confidence metric measures. Laboratories get no credit for testing whether their own filters work. All three are gaps a patient club can close better than a funded laboratory can.',
                 zh: '十年的從頭單體設計文獻，總共只產出 **614** 個公開表徵的設計，因為紀錄系統性地遺漏失敗。失敗中有 **65%** 是不溶與聚集，而沒有任何信賴度指標在量測它。實驗室檢驗「自己的篩選器有沒有用」得不到任何功勞。這三個缺口，一個有耐心的社團都能比一個有補助的實驗室填得更好。'
@@ -146,8 +146,8 @@
           h.bio('invDogma', {
             title: { en: 'Folding and its inverse', zh: '摺疊與它的反問題' },
             sub: {
-              en: 'Prediction asks what shape a sequence takes. Design asks which sequence takes a shape — or does a job. No search algorithm will ever cover 10¹³⁰, so the model has to put you in the right neighbourhood before searching starts.',
-              zh: '預測問的是一條序列會變成什麼形狀。設計問的是哪條序列會變成某個形狀——或完成某項工作。沒有任何搜尋演算法能覆蓋 10¹³⁰，所以模型必須在搜尋開始之前，先把你放進正確的鄰域。'
+              en: 'Prediction asks what shape a sequence takes. Design asks which sequence takes a shape, or does a job. No search algorithm will ever cover 10¹³⁰, so the model has to put you in the right neighbourhood before searching starts.',
+              zh: '預測問的是一條序列會變成什麼形狀。設計問的是哪條序列會變成某個形狀，或完成某項工作。沒有任何搜尋演算法能覆蓋 10¹³⁰，所以模型必須在搜尋開始之前，先把你放進正確的鄰域。'
             },
             caption: {
               en: 'Anfinsen, *Science* 181:223 (1973); sequence-space framing after Huang, Boyken & Baker, *Nature* 537:320 (2016).',
@@ -163,16 +163,16 @@
 
       /* ---------- chapter index ---------- */
       var chapters = [
-        { id: 'chronicle', n: '01', t: { en: 'Chronicle 1951–2026', zh: '編年史 1951–2026' }, d: { en: 'Six eras on one spine, with the seven moments where the kind of problem being solved actually changed — and nine things the popular account gets wrong.', zh: '六個時代放在同一條主軸上，標出「所解決問題的種類」真正改變的七個時刻——以及流行敘事講錯的九件事。' } },
+        { id: 'chronicle', n: '01', t: { en: 'Chronicle 1951–2026', zh: '編年史 1951–2026' }, d: { en: 'Six eras on one spine, with the seven moments where the kind of problem being solved actually changed, plus nine things the popular account gets wrong.', zh: '六個時代放在同一條主軸上，標出「所解決問題的種類」真正改變的七個時刻，以及流行敘事講錯的九件事。' } },
         { id: 'years', n: '02', t: { en: '2024–2026, year by year', zh: '2024–2026 逐年演進' }, d: { en: 'High resolution on the last three years: architecture unified and a Nobel Prize, then catalysis cracked, then the field audited its own instruments.', zh: '對最近三年的高解析度切片：架構統一加一座諾貝爾獎，接著催化被攻破，然後這個領域稽核了自己的儀器。' } },
-        { id: 'frontier', n: '03', t: { en: '2026 Frontier & state of the art', zh: '2026 前沿與技術現狀' }, d: { en: 'Fifteen capability axes, each with what is routine, what is frontier, what is unsolved — plus eleven things people believe that are no longer true.', zh: '十五條能力軸，每一條標明什麼已常規、什麼是前沿、什麼未解——外加十一件人們仍相信但已不成立的事。' } },
+        { id: 'frontier', n: '03', t: { en: '2026 Frontier & state of the art', zh: '2026 前沿與技術現狀' }, d: { en: 'Fifteen capability axes, each with what is routine, what is frontier, what is unsolved, plus eleven things people believe that are no longer true.', zh: '十五條能力軸，每一條標明什麼已常規、什麼是前沿、什麼未解，外加十一件人們仍相信但已不成立的事。' } },
         { id: 'cases', n: '04', t: { en: 'Ten case studies', zh: '十個關鍵案例' }, d: { en: 'Eleven tools and the landmark result each is remembered for, with the real numbers, the honest caveat and the licence.', zh: '十一個工具，以及每一個被記住的那項里程碑成果，附真實數字、誠實的保留與授權條款。' } },
         { id: 'bottlenecks', n: '05', t: { en: 'Bottleneck analysis', zh: '瓶頸分析' }, d: { en: 'Ten bottlenecks with quantitative evidence, and the one that is a multiplier on all the others. Plus three a small team can genuinely attack.', zh: '十個附量化證據的瓶頸，以及作為其他所有瓶頸乘數的那一個。另附小團隊真正能攻的三個。' } },
-        { id: 'future', n: '06', t: { en: '2027–2031 forecast', zh: '2027–2031 趨勢預測' }, d: { en: 'Fourteen falsifiable predictions, each with its basis, its leading indicator and what would prove it wrong — and ten things that will not happen.', zh: '十四條可否證的預測，每條附依據、先行指標與否證條件——以及十件不會發生的事。' } },
+        { id: 'future', n: '06', t: { en: '2027–2031 forecast', zh: '2027–2031 趨勢預測' }, d: { en: 'Fourteen falsifiable predictions, each with its basis, its leading indicator and what would prove it wrong, plus ten things that will not happen.', zh: '十四條可否證的預測，每條附依據、先行指標與否證條件，以及十件不會發生的事。' } },
         { id: 'gems', n: '07', t: { en: 'GEMS pathways', zh: 'GEMS 應用路徑' }, d: { en: 'Four Science for Good tracks, eleven iGEM 2027 concepts scored for feasibility, the compounding assets, and an unflinching list of what a student team cannot do.', zh: '四條科學向善軌道、十一個經可行性評分的 iGEM 2027 概念、可複利累積的資產，以及一份毫不迴避的「學生團隊做不到什麼」清單。' } },
-        { id: 'toolbox', n: '08', t: { en: 'Toolbox', zh: '工具地圖' }, d: { en: 'Which tool answers which question, with access route, compute requirement, licence and cost — and a minimum viable stack that runs on a free Colab tier.', zh: '哪個工具回答哪個問題，附取用途徑、運算需求、授權與成本——以及一套在免費 Colab 層就能跑的最小可行堆疊。' } },
+        { id: 'toolbox', n: '08', t: { en: 'Toolbox', zh: '工具地圖' }, d: { en: 'Which tool answers which question, with access route, compute requirement, licence and cost, plus a minimum viable stack that runs on a free Colab tier.', zh: '哪個工具回答哪個問題，附取用途徑、運算需求、授權與成本，以及一套在免費 Colab 層就能跑的最小可行堆疊。' } },
         { id: 'glossary', n: '09', t: { en: 'Metrics & terms', zh: '指標與術語' }, d: { en: 'What pLDDT, ipTM, scRMSD and k_cat/K_M actually measure, the trap attached to each, a nine-question reading checklist and a bilingual glossary.', zh: 'pLDDT、ipTM、scRMSD 與 k_cat/K_M 實際量的是什麼、各自的陷阱，一份九問檢查表，以及中英對照術語表。' } },
-        { id: 'refs', n: '10', t: { en: 'References', zh: '參考資料' }, d: { en: 'All ' + NREF + ' sources, grouped by chapter and filterable — plus a plain statement of how this report was assembled and where it is weak.', zh: '全部 ' + NREF + ' 筆出處，依章節分組並可篩選——另附本報告如何彙編、以及弱在哪裡的直白說明。' } }
+        { id: 'refs', n: '10', t: { en: 'References', zh: '參考資料' }, d: { en: 'All ' + NREF + ' sources, grouped by chapter and filterable, plus a plain statement of how this report was assembled and where it is weak.', zh: '全部 ' + NREF + ' 筆出處，依章節分組並可篩選，另附本報告如何彙編、以及弱在哪裡的直白說明。' } }
       ];
       out += h.sec({
         id: 'o-chapters',
@@ -203,8 +203,8 @@
             { en: '**As of 20 November 2026, CASP17 results are not public.** Its four new categories cover exactly the axes this report identifies as weakest, so several claims here should be re-checked against them. Anything you read now about CASP17 outcomes is unsourced.', zh: '**截至 2026 年 11 月 20 日，CASP17 結果尚未公開。** 它的四個新類別正好涵蓋本報告指出最弱的那幾軸，因此此處有幾項主張應在結果出來後重新核對。你現在讀到的任何關於 CASP17 結果的說法都沒有來源。' }
           ]) +
           h.note({
-            en: 'Switch language with the EN / 中文 toggle in the header; the choice is remembered. Every figure has a table view for the underlying numbers, and the structure viewers load coordinates live from the RCSB Protein Data Bank — drag to rotate, scroll to zoom. The full method statement, including where this report is weak, is on the [References](#refs) page.',
-            zh: '用頁首的 EN／中文 切換語言，選擇會被記住。每張圖都有表格檢視可看底層數字，而結構檢視器會直接從 RCSB 蛋白質資料庫即時載入座標——拖曳可旋轉、滾動可縮放。完整的方法說明（包括本報告弱在哪裡）在[參考資料](#refs)頁。'
+            en: 'Switch language with the EN / 中文 toggle in the header; the choice is remembered. Every figure has a table view for the underlying numbers, and the structure viewers load coordinates live from the RCSB Protein Data Bank: drag to rotate, scroll to zoom. The full method statement, including where this report is weak, is on the [References](#refs) page.',
+            zh: '用頁首的 EN／中文 切換語言，選擇會被記住。每張圖都有表格檢視可看底層數字，而結構檢視器會直接從 RCSB 蛋白質資料庫即時載入座標：拖曳可旋轉、滾動可縮放。完整的方法說明（包括本報告弱在哪裡）在[參考資料](#refs)頁。'
           })
       });
 

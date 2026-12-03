@@ -35,8 +35,8 @@
         kick: { en: 'Confidence metrics', zh: '信賴度指標' },
         h2: { en: 'What the model thinks of its own answer', zh: '模型對自己答案的看法' },
         lede: {
-          en: 'These are self-reported. They are calibrated against the training distribution, which means they are informative about familiar problems and silent about unfamiliar ones — and a designed protein is, by construction, unfamiliar.',
-          zh: '這些都是模型自評。它們是針對訓練分布校準的——也就是說，對熟悉的問題有資訊量，對陌生的問題則沉默；而一個設計出來的蛋白質，從定義上就是陌生的。'
+          en: 'These are self-reported. They are calibrated against the training distribution, which means they are informative about familiar problems and silent about unfamiliar ones. A designed protein is, by construction, unfamiliar.',
+          zh: '這些都是模型自評。它們是針對訓練分布校準的，也就是說，對熟悉的問題有資訊量，對陌生的問題則沉默；而一個設計出來的蛋白質，從定義上就是陌生的。'
         },
         body:
           h.tbl({
@@ -70,8 +70,8 @@
                 zh: '通常只被當成圖來看、不被量化，因此很少以可比較的數字進入論文。'
               }],
               ['**pTM**', '0–1', {
-                en: 'Predicted TM-score for the whole complex — a global fold-level confidence.',
-                zh: '對整個複合體預測的 TM-score——全域摺疊層級的信賴度。'
+                en: 'Predicted TM-score for the whole complex, a global fold-level confidence.',
+                zh: '對整個複合體預測的 TM-score，即全域摺疊層級的信賴度。'
               }, {
                 en: '>0.5 same fold; >0.8 confident.',
                 zh: '>0.5 同一摺疊；>0.8 可信。'
@@ -80,14 +80,14 @@
                 zh: '被最大的那條鏈主導。一個龐大而可信的標的配上放錯位置的小結合蛋白，分數依然漂亮。'
               }],
               ['**ipTM**', '0–1', {
-                en: 'Interface pTM — pTM restricted to inter-chain residue pairs. The headline number for "is this complex real?"',
-                zh: '界面 pTM——只取跨鏈殘基對的 pTM。「這個複合體是真的嗎」的招牌數字。'
+                en: 'Interface pTM, meaning pTM restricted to inter-chain residue pairs. The headline number for "is this complex real?"',
+                zh: '界面 pTM，即只取跨鏈殘基對的 pTM。「這個複合體是真的嗎」的招牌數字。'
               }, {
                 en: 'Commonly >0.8 treated as a confident interface; <0.6 usually discarded.',
                 zh: '一般 >0.8 視為可信界面；<0.6 通常捨棄。'
               }, {
-                en: '**The most over-trusted number in the field.** One measured iGEM dataset found ipTM ranked wet-lab binders with Kendall τ ≈ −0.20 — worse than random ordering. It is a *plausibility* filter, not a *ranking* function.',
-                zh: '**本領域最被過度信任的數字。** 一份實測的 iGEM 資料集發現 ipTM 對實驗結合能力的排序 Kendall τ ≈ −0.20——比隨機排序還差。它是*合理性*篩選器，不是*排序*函數。'
+                en: '**The most over-trusted number in the field.** One measured iGEM dataset found ipTM ranked wet-lab binders with Kendall τ ≈ −0.20, worse than random ordering. It is a *plausibility* filter, not a *ranking* function.',
+                zh: '**本領域最被過度信任的數字。** 一份實測的 iGEM 資料集發現 ipTM 對實驗結合能力的排序 Kendall τ ≈ −0.20，比隨機排序還差。它是*合理性*篩選器，不是*排序*函數。'
               }],
               ['**PLDDT-PLI / LDDT-PLI**', '0–1', {
                 en: 'Protein–ligand interface LDDT: how well the predicted contacts between a protein and its small-molecule ligand match the experiment.',
@@ -102,8 +102,8 @@
             ]
           }) +
           h.warn({
-            en: '**The one-line version:** confidence metrics are good at saying *"this is not a protein"* and bad at saying *"this is the best protein"*. Use them to discard, never to rank.',
-            zh: '**一句話版本：** 信賴度指標擅長說「這不是個蛋白質」，不擅長說「這是最好的蛋白質」。用它們來淘汰，絕不要用來排名。'
+            en: 'Confidence metrics are good at saying *"this is not a protein"* and bad at saying *"this is the best protein"*. Use them to discard, never to rank.',
+            zh: '信賴度指標擅長說「這不是個蛋白質」，不擅長說「這是最好的蛋白質」。用它們來淘汰，絕不要用來排名。'
           })
       });
 
@@ -113,8 +113,8 @@
         kick: { en: 'Structural accuracy', zh: '結構準確度' },
         h2: { en: 'How right a structure actually is', zh: '一個結構到底對不對' },
         lede: {
-          en: 'These require a ground truth — a crystal, cryo-EM or NMR structure. They are the metrics of structure *prediction*; most design papers never get to use them, because nobody solved the structure of the design.',
-          zh: '這些需要一個標準答案——晶體、冷凍電顯或核磁共振結構。它們是結構*預測*的指標；大多數設計論文從來用不上，因為沒有人去解那個設計的結構。'
+          en: 'These require a ground truth: a crystal, cryo-EM or NMR structure. They are the metrics of structure *prediction*; most design papers never get to use them, because nobody solved the structure of the design.',
+          zh: '這些需要一個標準答案：晶體、冷凍電顯或核磁共振結構。它們是結構*預測*的指標；大多數設計論文從來用不上，因為沒有人去解那個設計的結構。'
         },
         body:
           h.cards([
@@ -123,7 +123,7 @@
               h: { en: 'RMSD', zh: 'RMSD（均方根偏差）' },
               p: {
                 en: 'Root-mean-square deviation after optimal superposition, in ångströms. Lower is better. Sensitive to length and to a single badly-placed loop, which can wreck an otherwise perfect model. Usually quoted over Cα atoms or over the backbone.',
-                zh: '最佳疊合後的均方根偏差，單位埃。越低越好。對長度敏感，也對單一放錯的環敏感——一個環就能毀掉一個其餘完美的模型。通常以 Cα 原子或主鏈計算。'
+                zh: '最佳疊合後的均方根偏差，單位埃。越低越好。對長度敏感，也對單一放錯的環敏感，一個環就能毀掉一個其餘完美的模型。通常以 Cα 原子或主鏈計算。'
               }
             },
             {
@@ -138,16 +138,16 @@
               chips: [{ t: '0–100', k: 'b' }],
               h: { en: 'GDT_TS', zh: 'GDT_TS' },
               p: {
-                en: 'Global distance test, total score — the historical CASP metric. The share of residues within a set of distance cut-offs of the true position, averaged. AlphaFold2 at CASP14 posted a median of 92.4 across assessed domains, around 87 in the hardest free-modelling category.',
-                zh: '全域距離測試總分——CASP 的歷史指標。落在一組距離門檻內的殘基比例取平均。AlphaFold2 在 CASP14 的中位數為 92.4，最難的自由建模類別約 87。'
+                en: 'Global distance test, total score, the historical CASP metric. The share of residues within a set of distance cut-offs of the true position, averaged. AlphaFold2 at CASP14 posted a median of 92.4 across assessed domains, around 87 in the hardest free-modelling category.',
+                zh: '全域距離測試總分，CASP 的歷史指標。落在一組距離門檻內的殘基比例取平均。AlphaFold2 在 CASP14 的中位數為 92.4，最難的自由建模類別約 87。'
               }
             },
             {
               chips: [{ t: { en: 'resolution', zh: '解析度' }, k: 'g' }],
               h: { en: 'Å resolution, in experiment', zh: '實驗的 Å 解析度' },
               p: {
-                en: 'In crystallography and cryo-EM, resolution is a property of the *data*, not of a comparison. 1.2 Å is near-atomic; 3.5 Å shows backbone and bulky side chains; above 4 Å you are fitting a model into a shape. Do not compare a prediction\'s RMSD with an experiment\'s resolution — they are different quantities.',
-                zh: '在晶體學與冷凍電顯中，解析度是*資料*的性質，不是比較的結果。1.2 Å 近乎原子級；3.5 Å 可見主鏈與大側鏈；超過 4 Å 就是把模型塞進一團形狀裡。不要把預測的 RMSD 和實驗的解析度相比——它們是不同的量。'
+                en: 'In crystallography and cryo-EM, resolution is a property of the *data*, not of a comparison. 1.2 Å is near-atomic; 3.5 Å shows backbone and bulky side chains; above 4 Å you are fitting a model into a shape. Do not compare a prediction\'s RMSD with an experiment\'s resolution; they are different quantities.',
+                zh: '在晶體學與冷凍電顯中，解析度是*資料*的性質，不是比較的結果。1.2 Å 近乎原子級；3.5 Å 可見主鏈與大側鏈；超過 4 Å 就是把模型塞進一團形狀裡。不要把預測的 RMSD 和實驗的解析度相比；它們是不同的量。'
               }
             }
           ], 'g2')
@@ -190,8 +190,8 @@
                 en: '"Does this backbone correspond to any sequence at all?"',
                 zh: '「這個主鏈到底對應得上任何序列嗎？」'
               }, {
-                en: 'The 2 Å threshold is **length-confounded** — short proteins pass more easily. scTM and scRMSD disagree with each other. And the whole loop can be satisfied by generating idealised, boring, AF2-friendly folds.',
-                zh: '2 Å 門檻與**長度混淆**——短蛋白更容易通過。scTM 與 scRMSD 彼此不一致。而且整個迴圈可以靠生成理想化、乏味、對 AF2 友善的摺疊來滿足。'
+                en: 'The 2 Å threshold is **length-confounded**, because short proteins pass more easily. scTM and scRMSD disagree with each other. And the whole loop can be satisfied by generating idealised, boring, AF2-friendly folds.',
+                zh: '2 Å 門檻與**長度混淆**，因為短蛋白更容易通過。scTM 與 scRMSD 彼此不一致。而且整個迴圈可以靠生成理想化、乏味、對 AF2 友善的摺疊來滿足。'
               }],
               ['**Novelty**', {
                 en: 'Highest TM-score to anything in the PDB (lower = more novel), via Foldseek or TM-align.',
@@ -200,8 +200,8 @@
                 en: '"Did the model invent something, or recite?"',
                 zh: '「模型是發明了東西，還是在背誦？」'
               }, {
-                en: 'Novelty scores **inflate as the reference set grows**, and a novel fold is not a useful fold — the least natural structures are often the least expressible.',
-                zh: '新穎性分數會**隨參考資料集增大而膨脹**；而且新穎的摺疊不等於有用的摺疊——最不自然的結構常常最難表達。'
+                en: 'Novelty scores **inflate as the reference set grows**, and novelty does not imply usefulness: the least natural structures are often the least expressible.',
+                zh: '新穎性分數會**隨參考資料集增大而膨脹**；而且新穎不代表有用：最不自然的結構常常最難表達。'
               }],
               ['**Diversity**', {
                 en: 'Average pairwise TM-score within a generated set, or the number of distinct structural clusters.',
@@ -242,24 +242,24 @@
             ],
             rows: [
               ['**K_D**', 'M (often nM, µM)', {
-                en: 'Equilibrium dissociation constant — lower is tighter. mM = essentially non-binding; µM = weak but real; 1–100 nM = a good binder; pM = antibody-grade. A de novo designed binder landing at 10–100 nM is a genuine result; landing at 10 µM is a starting point.',
-                zh: '平衡解離常數——越低結合越緊。mM 基本上等於不結合；µM = 弱但真實；1–100 nM = 好的結合蛋白；pM = 抗體級。從頭設計的結合蛋白落在 10–100 nM 是真成果；落在 10 µM 是一個起點。'
+                en: 'Equilibrium dissociation constant: lower is tighter. mM = essentially non-binding; µM = weak but real; 1–100 nM = a good binder; pM = antibody-grade. A de novo designed binder landing at 10–100 nM is a genuine result; landing at 10 µM is a starting point.',
+                zh: '平衡解離常數：越低結合越緊。mM 基本上等於不結合；µM = 弱但真實；1–100 nM = 好的結合蛋白；pM = 抗體級。從頭設計的結合蛋白落在 10–100 nM 是真成果；落在 10 µM 是一個起點。'
               }],
               ['**k_cat**', 's⁻¹', {
-                en: 'Turnover number — how many substrate molecules one enzyme molecule converts per second. Natural enzymes span ~0.1 to >10⁴.',
-                zh: '轉換數——一個酵素分子每秒轉換多少受質分子。天然酵素範圍約 0.1 到 >10⁴。'
+                en: 'Turnover number: how many substrate molecules one enzyme molecule converts per second. Natural enzymes span ~0.1 to >10⁴.',
+                zh: '轉換數：一個酵素分子每秒轉換多少受質分子。天然酵素範圍約 0.1 到 >10⁴。'
               }],
               ['**k_cat/K_M**', 'M⁻¹s⁻¹', {
-                en: '**Catalytic efficiency — the single most important number in enzyme design.** A diffusion-limited natural enzyme reaches ~10⁸–10⁹. De novo designed enzymes have historically sat 3–6 orders of magnitude below that; closing this gap is the field\'s open problem (see the Bottlenecks chapter).',
-                zh: '**催化效率——酵素設計中最重要的單一數字。** 受擴散限制的天然酵素可達約 10⁸–10⁹。從頭設計的酵素歷來比它低 3–6 個數量級；填平這道差距是本領域的未解問題（見「瓶頸分析」一章）。'
+                en: '**Catalytic efficiency, the single most important number in enzyme design.** A diffusion-limited natural enzyme reaches ~10⁸–10⁹. De novo designed enzymes have historically sat 3–6 orders of magnitude below that; closing this gap is the field\'s open problem (see the Bottlenecks chapter).',
+                zh: '**催化效率，酵素設計中最重要的單一數字。** 受擴散限制的天然酵素可達約 10⁸–10⁹。從頭設計的酵素歷來比它低 3–6 個數量級；填平這道差距是本領域的未解問題（見「瓶頸分析」一章）。'
               }],
               ['**Rate enhancement** (k_cat/k_uncat)', '×', {
-                en: 'How much faster the catalysed reaction runs than the uncatalysed one. A designed enzyme can show a large rate enhancement and still have terrible absolute efficiency — the two are different claims.',
-                zh: '被催化的反應比未催化快多少倍。一個設計酵素可以有很大的速率提升，絕對效率卻仍然糟糕——這是兩個不同的主張。'
+                en: 'How much faster the catalysed reaction runs than the uncatalysed one. A designed enzyme can show a large rate enhancement and still have terrible absolute efficiency; the two are different claims.',
+                zh: '被催化的反應比未催化快多少倍。一個設計酵素可以有很大的速率提升，絕對效率卻仍然糟糕；這是兩個不同的主張。'
               }],
               ['**T_m**', '°C', {
-                en: 'Melting temperature — the midpoint of thermal unfolding, usually from a differential-scanning-fluorimetry (thermal shift) assay. Designed proteins are famously *hyperstable*, often >90 °C, which is a symptom of over-optimised hydrophobic cores rather than a triumph.',
-                zh: '熔點——熱變性的中點，通常以差示掃描螢光法（熱位移分析）測得。設計蛋白出名地*超穩定*，常 >90 °C；這是疏水核過度最佳化的症狀，而不是勝利。'
+                en: 'Melting temperature: the midpoint of thermal unfolding, usually from a differential-scanning-fluorimetry (thermal shift) assay. Designed proteins are famously *hyperstable*, often >90 °C, which is a symptom of over-optimised hydrophobic cores rather than a triumph.',
+                zh: '熔點：熱變性的中點，通常以差示掃描螢光法（熱位移分析）測得。設計蛋白出名地*超穩定*，常 >90 °C；這是疏水核過度最佳化的症狀，而不是勝利。'
               }],
               ['**Expression / solubility**', '%', {
                 en: 'The share of designs that come out of the cell as soluble protein at all. This, not binding, is what kills most design campaigns: in published collections the soluble-expression gate removes the majority of designs, and **no confidence metric predicts it**.',
@@ -310,8 +310,8 @@
             chips: [{ t: '4', k: 'a' }],
             h: { en: 'Publication bias', zh: '發表偏差' },
             p: {
-              en: 'The literature records designs that worked. One 2026 meta-analysis of de novo monomer designs had to exclude every design with no reported experimental outcome — the failures are simply not written down, which makes every aggregate hit rate an overestimate.',
-              zh: '文獻只記錄成功的設計。一份 2026 年針對從頭設計單體的綜合分析，必須排除所有未報告實驗結果的設計——失敗根本沒被寫下來，這使得任何彙總命中率都是高估。'
+              en: 'The literature records designs that worked. One 2026 meta-analysis of de novo monomer designs had to exclude every design with no reported experimental outcome: the failures are simply not written down, which makes every aggregate hit rate an overestimate.',
+              zh: '文獻只記錄成功的設計。一份 2026 年針對從頭設計單體的綜合分析，必須排除所有未報告實驗結果的設計：失敗根本沒被寫下來，這使得任何彙總命中率都是高估。'
             }
           },
           {
@@ -326,8 +326,8 @@
             chips: [{ t: '6', k: 'a' }],
             h: { en: 'The static-structure assumption', zh: '靜態結構假設' },
             p: {
-              en: 'A single predicted structure is a single conformation. Multiple random seeds do **not** give you a thermodynamic ensemble — the AlphaFold3 paper says so explicitly. Any claim about allostery, dynamics or conformational change needs a method built for it.',
-              zh: '單一預測結構就是單一構型。多個隨機種子**不會**給你熱力學集合——AlphaFold3 的論文明確這樣說。任何關於別位調控、動力學或構型變化的主張，都需要為此設計的方法。'
+              en: 'A single predicted structure is a single conformation. Multiple random seeds do **not** give you a thermodynamic ensemble, and the AlphaFold3 paper says so explicitly. Any claim about allostery, dynamics or conformational change needs a method built for it.',
+              zh: '單一預測結構就是單一構型。多個隨機種子**不會**給你熱力學集合，AlphaFold3 的論文明確這樣說。任何關於別位調控、動力學或構型變化的主張，都需要為此設計的方法。'
             }
           }
         ], 'g3')
@@ -348,14 +348,14 @@
           { en: '**How many expressed solubly?** If this is missing, the success rate is not interpretable.', zh: '**有幾個能可溶表達？** 少了這個數字，成功率就無法解讀。' },
           { en: '**What is the strongest result, and what is the median result?** A single excellent design and a population of good designs are different achievements.', zh: '**最強的結果是什麼，中位數的結果是什麼？** 一個極佳的設計，和一群不錯的設計，是兩種不同的成就。' },
           { en: '**Was any structure solved experimentally?** Crystal, cryo-EM or NMR agreement with the model is the field\'s gold standard and is increasingly skipped.', zh: '**有任何結構被實驗解出嗎？** 晶體、冷凍電顯或核磁與模型的一致性是本領域的黃金標準，而且越來越常被略過。' },
-          { en: '**Did the designed thing need directed evolution afterwards?** Many headline affinities and efficiencies are post-maturation numbers. That is legitimate — but it is a different claim about what design can do.', zh: '**設計出來的東西事後需要定向演化嗎？** 許多招牌親和力與效率都是成熟化之後的數字。這沒問題——但它對「設計能做什麼」是一個不同的主張。' },
+          { en: '**Did the designed thing need directed evolution afterwards?** Many headline affinities and efficiencies are post-maturation numbers. That is legitimate, but it is a different claim about what design can do.', zh: '**設計出來的東西事後需要定向演化嗎？** 許多招牌親和力與效率都是成熟化之後的數字。這沒問題，但它對「設計能做什麼」是一個不同的主張。' },
           { en: '**Are the weights and code actually available, under what licence?** "Open" covers everything from MIT to "weights on request at our sole discretion".', zh: '**權重與程式碼真的可取得嗎，用什麼授權？**「開放」涵蓋了從 MIT 到「權重依我們全權裁量提供」的一切。' },
           { en: '**What was the compute cost?** A method needing 200 GPU-hours per target is a different tool from one needing 20 minutes, even if the success rates match.', zh: '**計算成本多少？** 每個標的需要 200 GPU 小時的方法，和需要 20 分鐘的方法，即使成功率相同也是不同的工具。' },
           { en: '**Which targets failed?** A paper that reports seven successes and no failures has told you nothing about designability.', zh: '**哪些標的失敗了？** 一篇報告七個成功、零個失敗的論文，完全沒有告訴你任何關於「可設計性」的資訊。' }
         ], true) +
           h.take({ en: 'The GEMS rule', zh: 'GEMS 規則' }, {
-            en: 'No computational figure enters a wiki or a report unless its caption states **what decision it changed**. If the opposite result would have changed nothing, the figure is decoration — move it to the supplementary material.',
-            zh: '任何計算圖表要進 wiki 或報告，圖說必須寫出**它改變了什麼決定**。如果相反的結果什麼也不會改變，那張圖就只是裝飾——移到補充資料去。'
+            en: 'No computational figure enters a wiki or a report unless its caption states **what decision it changed**. If the opposite result would have changed nothing, the figure is decoration, so move it to the supplementary material.',
+            zh: '任何計算圖表要進 wiki 或報告，圖說必須寫出**它改變了什麼決定**。如果相反的結果什麼也不會改變，那張圖就只是裝飾，移到補充資料去。'
           })
       });
 
@@ -370,14 +370,14 @@
         ['MSA', '多序列比對', { en: 'Multiple sequence alignment. Stacking homologous sequences reveals co-varying residue pairs, which imply spatial contacts. The information source behind AlphaFold2; AlphaFold3 and single-sequence models lean on it far less.', zh: '多序列比對。把同源序列疊起來，可看出共變異的殘基對，暗示空間上的接觸。AlphaFold2 背後的資訊來源；AlphaFold3 與單序列模型對它的依賴少得多。' }],
         ['pLM', '蛋白質語言模型', { en: 'Protein language model. A transformer trained on raw sequences, usually by masked-token prediction. ESM is the best-known family.', zh: '蛋白質語言模型。以原始序列訓練的 transformer，通常用遮罩字元預測。ESM 是最知名的家族。' }],
         ['Zero-shot fitness prediction', '零樣本適應度預測', { en: 'Ranking mutations by a model\'s likelihood, with no assay data for that protein. Surprisingly competitive, and the cheapest useful thing a pLM does.', zh: '用模型的似然度為突變排序，完全不使用該蛋白的實驗資料。效果意外地有競爭力，也是蛋白質語言模型最便宜的有用功能。' }],
-        ['Theozyme', '理論酵素', { en: 'A quantum-chemically optimised arrangement of catalytic groups around a transition state — an active site with no protein around it yet. Step one of classical enzyme design.', zh: '以量子化學最佳化的催化基團幾何排列，圍繞著過渡態——一個還沒有蛋白包著的活性位。古典酵素設計的第一步。' }],
+        ['Theozyme', '理論酵素', { en: 'A quantum-chemically optimised arrangement of catalytic groups around a transition state, an active site with no protein around it yet. Step one of classical enzyme design.', zh: '以量子化學最佳化的催化基團幾何排列，圍繞著過渡態，也就是一個還沒有蛋白包著的活性位。古典酵素設計的第一步。' }],
         ['Rotamer', '旋轉異構物', { en: 'A discrete, statistically favoured side-chain conformation. Discretising side chains into rotamers is what made design a finite combinatorial problem (Ponder & Richards, 1987).', zh: '離散、統計上偏好的側鏈構型。把側鏈離散化為旋轉異構物，是讓設計變成有限組合問題的關鍵（Ponder & Richards, 1987）。' }],
         ['Hotspot residue', '熱點殘基', { en: 'A residue contributing disproportionately to binding energy at an interface. Binder design pipelines take hotspots on the target as their anchor.', zh: '在界面上對結合能貢獻不成比例的殘基。結合蛋白設計流程以標的上的熱點為錨點。' }],
         ['Epitope', '抗原決定位', { en: 'The specific patch of a target that a binder or antibody recognises. "Epitope-specified design" means you choose the patch in advance rather than taking whatever the selection gives you.', zh: '結合蛋白或抗體所識別的標的上特定區塊。「指定抗原決定位的設計」意味著你事先選定區塊，而不是接受篩選給你的任何結果。' }],
         ['Miniprotein / mini-binder', '迷你蛋白／迷你結合蛋白', { en: 'A designed binder of roughly 40–65 residues, typically a hyperstable helical bundle. The workhorse format of the 2017–2026 period.', zh: '約 40–65 個殘基的設計結合蛋白，通常是超穩定的螺旋束。2017–2026 年間的主力格式。' }],
         ['Nanobody / VHH', '奈米抗體／VHH', { en: 'A single immunoglobulin variable domain (~15 kDa) from camelids. A major target of de novo antibody design because it is small and single-chain.', zh: '來自駱駝科的單一免疫球蛋白可變區（約 15 kDa）。因為小且單鏈，是從頭抗體設計的主要目標。' }],
         ['Nanocage', '奈米籠', { en: 'A designed, self-assembling protein shell, typically tetrahedral, octahedral or icosahedral. Used for vaccine antigen display and cargo delivery.', zh: '設計出的自組裝蛋白外殼，通常為四面體、八面體或二十面體。用於疫苗抗原展示與貨物遞送。' }],
-        ['Directed evolution', '定向演化', { en: 'Iterated mutagenesis and selection, needing no structural model. Not a rival to computational design but its complement: design jumps to a new region of sequence space, evolution climbs the local hill.', zh: '反覆的突變與篩選，不需要結構模型。它不是計算設計的對手，而是互補：設計跳到序列空間的新區域，演化爬上當地的山丘。' }],
+        ['Directed evolution', '定向演化', { en: 'Iterated mutagenesis and selection, needing no structural model. It complements computational design: design jumps to a new region of sequence space, evolution climbs the local hill.', zh: '反覆的突變與篩選，不需要結構模型。它與計算設計互補：設計跳到序列空間的新區域，演化爬上當地的山丘。' }],
         ['Deep mutational scanning', '深度突變掃描', { en: 'Measuring the effect of thousands of mutations in one pooled experiment, usually by display plus sequencing. The main source of large labelled protein-fitness datasets.', zh: '在一次混合實驗中量測數千個突變的效應，通常以展示技術加定序完成。大型帶標籤蛋白適應度資料集的主要來源。' }],
         ['Split reporter assay', '分裂報告基因分析', { en: 'Splitting GFP or a luciferase into two non-functional halves, each fused to one partner, so that signal appears only if the partners associate. The standard cheap binding and solubility readout.', zh: '把 GFP 或螢光酶切成兩個無功能的半邊，各融合一個夥伴；只有夥伴結合時才出現訊號。便宜的結合與可溶性讀出標準方法。' }],
         ['DSF / thermal shift', '差示掃描螢光法／熱位移', { en: 'Heating a protein with a dye that reports unfolding, to get T_m. A plate reader and a PCR machine are enough, which is why it is the most student-accessible biophysics there is.', zh: '把蛋白與一種能報告去摺疊的染劑一起加熱，以取得 T_m。一台盤式讀取儀和一台 PCR 機就夠，這是學生最容易做到的生物物理量測。' }],

@@ -146,7 +146,7 @@
             opts: { min: 2026.0, max: 2027.95 },
             data: [
               { label: { en: 'Usable design–build–test season, 2026', zh: '2026 年可用的設計—建造—測試賽季' }, start: 2026.1, end: 2026.868, tone: 'b', note: { en: 'Jamboree from 13 Nov', zh: '大會自 11 月 13 日起' } },
-              { label: { en: 'Usable design–build–test season, 2027', zh: '2027 年可用的設計—建造—測試賽季' }, start: 2027.1, end: 2027.794, tone: 'a', note: { en: 'Jamboree 18–21 Oct — one cycle shorter', zh: '大會 10 月 18–21 日——少一個循環' } },
+              { label: { en: 'Usable design–build–test season, 2027', zh: '2027 年可用的設計—建造—測試賽季' }, start: 2027.1, end: 2027.794, tone: 'a', note: { en: 'Jamboree 18–21 Oct, one cycle shorter', zh: '大會 10 月 18–21 日，少一個循環' } },
               { label: { en: 'A realistic design→order→assay cycle', zh: '現實中一次設計→訂購→檢測的循環' }, start: 2027.1, end: 2027.27, tone: 'g', note: { en: '~6–8 weeks for a school team', zh: '學校團隊約 6–8 週' } },
               { label: { en: 'Wiki freeze and writing, non-negotiable', zh: 'Wiki 凍結與撰寫，不可壓縮' }, start: 2027.72, end: 2027.794, tone: 'r' }
             ],
@@ -339,11 +339,11 @@
             sub: { en: 'The dashed return path shows that each season\'s data makes the next season\'s question sharper rather than starting over.', zh: '虛線的回饋路徑顯示：每一季的資料讓下一季的問題更鋒利，而不是從頭開始。' },
             data: {
               stages: [
-                { label: { en: 'Build the assay', zh: '建立分析方法' }, tone: 'g', sub: { en: 'Concept 1 — split-reporter solubility panel', zh: '概念 1——分裂報告基因可溶性面板' }, items: [{ en: 'graded design panel', zh: '分級設計面板' }, { en: 'split-GFP + SDS-PAGE + CD', zh: '分裂 GFP + SDS-PAGE + 圓二色' }, { en: 'deposit as a Registry part', zh: '沉積為 Registry 零件' }] },
-                { label: { en: 'Point it at the metrics', zh: '把它指向指標' }, tone: 'b', sub: { en: 'Concept 2 — pre-registered calibration', zh: '概念 2——預先登錄的校準' }, items: [{ en: 'freeze the ranking first', zh: '先凍結排序' }, { en: 'same panel, new question', zh: '同一面板，新問題' }] },
-                { label: { en: 'Point it at real targets', zh: '把它指向真實標的' }, tone: 'b', sub: { en: 'Concept 5 — PET enzyme thermal ceiling', zh: '概念 5——PET 酵素熱上限' }, items: [{ en: 'T_m is the headline', zh: 'T_m 是主要結果' }, { en: 'populates the dataset', zh: '為資料集提供內容' }] },
-                { label: { en: 'Fix the expression problem', zh: '解決表達問題' }, tone: 'a', sub: { en: 'Concept 10 — B. subtilis secretion chassis', zh: '概念 10——枯草桿菌分泌底盤' }, items: [{ en: 'builds on existing team work', zh: '建立在團隊既有工作上' }, { en: 'changes the denominator', zh: '改變分母' }] },
-                { label: { en: 'Publish all of it, failures included', zh: '全部發表，含失敗' }, tone: 'v', sub: { en: 'Concept 6 — negative-results registry', zh: '概念 6——負面結果登錄庫' }, items: [{ en: 'the venue for everything above', zh: '以上全部的發表場所' }, { en: 'survives membership turnover', zh: '能撐過成員輪替' }] }
+                { label: { en: 'Build the assay', zh: '建立分析方法' }, tone: 'g', sub: { en: 'Concept 1: split-reporter solubility panel', zh: '概念 1：分裂報告基因可溶性面板' }, items: [{ en: 'graded design panel', zh: '分級設計面板' }, { en: 'split-GFP + SDS-PAGE + CD', zh: '分裂 GFP + SDS-PAGE + 圓二色' }, { en: 'deposit as a Registry part', zh: '沉積為 Registry 零件' }] },
+                { label: { en: 'Point it at the metrics', zh: '把它指向指標' }, tone: 'b', sub: { en: 'Concept 2: pre-registered calibration', zh: '概念 2：預先登錄的校準' }, items: [{ en: 'freeze the ranking first', zh: '先凍結排序' }, { en: 'same panel, new question', zh: '同一面板，新問題' }] },
+                { label: { en: 'Point it at real targets', zh: '把它指向真實標的' }, tone: 'b', sub: { en: 'Concept 5: PET enzyme thermal ceiling', zh: '概念 5：PET 酵素熱上限' }, items: [{ en: 'T_m is the headline', zh: 'T_m 是主要結果' }, { en: 'populates the dataset', zh: '為資料集提供內容' }] },
+                { label: { en: 'Fix the expression problem', zh: '解決表達問題' }, tone: 'a', sub: { en: 'Concept 10: B. subtilis secretion chassis', zh: '概念 10：枯草桿菌分泌底盤' }, items: [{ en: 'builds on existing team work', zh: '建立在團隊既有工作上' }, { en: 'changes the denominator', zh: '改變分母' }] },
+                { label: { en: 'Publish all of it, failures included', zh: '全部發表，含失敗' }, tone: 'v', sub: { en: 'Concept 6: negative-results registry', zh: '概念 6：負面結果登錄庫' }, items: [{ en: 'the venue for everything above', zh: '以上全部的發表場所' }, { en: 'survives membership turnover', zh: '能撐過成員輪替' }] }
               ],
               loop: { en: 'each season sharpens the next', zh: '每一季讓下一季更鋒利' }
             },

@@ -169,7 +169,7 @@
       g += el('path', { d: 'M' + (W - bw - 10) + ' ' + (y2 + bh / 2) + 'H' + (bw + 16), stroke: GREEN, 'stroke-width': 1.7 });
       g += el('path', { d: 'M' + (bw + 15) + ' ' + (y2 + bh / 2 - 4.5) + 'l-6 4.5 6 4.5z', fill: GREEN });
       g += tag(bw + 18, y2 + bh / 2 - 20, { en: 'DESIGN  ·  inverse folding', zh: '設計 · 反向摺疊' }, '#067a51', '#E8F8F1');
-      g += txt(0, 14, T({ en: 'One problem, two directions — and the hard one is downstairs', zh: '同一個問題的兩個方向——難的在下面' }), { fs: 11.4, fill: INK3, fw: 620 });
+      g += txt(0, 14, T({ en: 'One problem, two directions, and the hard one is downstairs', zh: '同一個問題的兩個方向，難的在下面' }), { fs: 11.4, fill: INK3, fw: 620 });
       g += txt(0, H - 8, T({ en: 'Sequence space for a 100-residue protein: 20¹⁰⁰ ≈ 10¹³⁰ options. Nature sampled ~10¹²·', zh: '100 個殘基的序列空間：20¹⁰⁰ ≈ 10¹³⁰ 種。自然界只取樣了約 10¹² 種。' }), { fs: 10.8, fill: INK3 });
     } else {
       var bw2 = W - 2, bh2 = 50, yy = 26;
@@ -177,7 +177,7 @@
       g += box(1, yy, bw2, bh2, { en: 'Amino-acid sequence', zh: '胺基酸序列' }, null, 'n'); yy += bh2;
       g += arrowV(W / 2, yy + 2, yy + 22, BLUE); yy += 24;
       g += box(1, yy, bw2, bh2, { en: '3-D structure', zh: '三維結構' }, null, 'b'); yy += bh2 + 18;
-      g += txt(0, yy, T({ en: 'Design — the inverse problem', zh: '設計——反問題' }), { fs: 11, fill: '#067a51', fw: 680 }); yy += 14;
+      g += txt(0, yy, T({ en: 'Design: the inverse problem', zh: '設計：反問題' }), { fs: 11, fill: '#067a51', fw: 680 }); yy += 14;
       g += box(1, yy, bw2, bh2, { en: 'Desired structure / function', zh: '目標結構／功能' }, null, 'g'); yy += bh2;
       g += arrowV(W / 2, yy + 2, yy + 22, GREEN); yy += 24;
       g += box(1, yy, bw2, bh2, { en: 'A sequence that folds to it', zh: '能摺成它的序列' }, null, 'g'); yy += bh2 + 16;
@@ -193,7 +193,7 @@
   function foldGallery(W) {
     var items = [
       { k: 'bundle', t: { en: 'Helical bundle', zh: '螺旋束' }, y: '1988–97', n: { en: 'first designed folds', zh: '最早的設計摺疊' } },
-      { k: 'top7', t: { en: 'Novel α/β fold', zh: '新穎 α/β 摺疊' }, y: '2003', n: { en: 'Top7 — not in nature', zh: 'Top7——自然界沒有' } },
+      { k: 'top7', t: { en: 'Novel α/β fold', zh: '新穎 α/β 摺疊' }, y: '2003', n: { en: 'Top7, not in nature', zh: 'Top7：自然界沒有' } },
       { k: 'tim', t: { en: 'TIM barrel', zh: 'TIM 桶' }, y: '2016', n: { en: 'idealised enzyme scaffold', zh: '理想化酵素骨架' } },
       { k: 'barrel', t: { en: 'β-barrel', zh: 'β 桶' }, y: '2018', n: { en: 'hardest H-bond geometry', zh: '最難的氫鍵幾何' } },
       { k: 'cage', t: { en: 'Self-assembling cage', zh: '自組裝奈米籠' }, y: '2012–16', n: { en: 'vaccines, delivery', zh: '疫苗、遞送' } },
@@ -265,7 +265,7 @@
       for (var i = 0; i < 3; i++) g += arrowH(bw * (i + 1) + 26 * i + 4, y + bh / 2, (bw + 26) * (i + 1) - 4);
       g += el('path', { d: 'M' + (3 * (bw + 26) - 12) + ' ' + (y + bh + 6) + 'V' + (y + bh + 24) + 'H' + (bw + 38) + 'V' + (y + bh + 8), fill: 'none', stroke: AMBER, 'stroke-width': 1.5, 'stroke-dasharray': '4 3' });
       g += el('path', { d: 'M' + (bw + 33.5) + ' ' + (y + bh + 10) + 'l4.5-7 4.5 7z', fill: AMBER });
-      g += txt(W / 2, y + bh + 36, T({ en: 'recycling × 3 — feed the structure back in', zh: '循環回饋 × 3——把結構再餵回去' }), { fs: 10.8, fill: '#9A5A00', anchor: 'middle', fw: 620 });
+      g += txt(W / 2, y + bh + 36, T({ en: 'recycling × 3: feed the structure back in', zh: '循環回饋 × 3：把結構再餵回去' }), { fs: 10.8, fill: '#9A5A00', anchor: 'middle', fw: 620 });
       g += txt(0, 12, T({ en: 'AlphaFold2 (2021): the first system whose errors were small enough to build on', zh: 'AlphaFold2（2021）：第一個「誤差小到可以被拿來用」的系統' }), { fs: 11.2, fill: INK3, fw: 620 });
       H = y + bh + 52;
     } else {
@@ -310,7 +310,7 @@
       g += el('circle', { cx: p[0], cy: p[1], r: 8.5, fill: k === 2 ? BLUE : '#DCE6F5', stroke: '#fff', 'stroke-width': 2 });
       g += txt(p[0], p[1], String(k + 1), { fs: 9.4, fill: k === 2 ? '#fff' : INK2, anchor: 'middle', bl: 'central', fw: 680 });
     });
-    g += txt(gx + 6, gy + 120, T({ en: 'edges = Cα distances, orientations, dihedrals — no sequence at all', zh: '邊 = Cα 距離、方向、二面角——完全不含序列' }), { fs: 10.2, fill: INK3 });
+    g += txt(gx + 6, gy + 120, T({ en: 'edges = Cα distances, orientations, dihedrals, with no sequence at all', zh: '邊 = Cα 距離、方向、二面角，完全不含序列' }), { fs: 10.2, fill: INK3 });
     /* right: decoding */
     var rx = vert ? 0 : half + 30, ry = vert ? 182 : 26;
     g += txt(rx, ry - 14, T({ en: '2 · Decode a sequence, residue by residue', zh: '2 · 逐殘基解碼出序列' }), { fs: 11.4, fill: INK, fw: 680 });
@@ -396,7 +396,7 @@
       });
       g += txt(cx, cy - 12, T({ en: 'cycle time', zh: '循環時間' }), { fs: 10.6, fill: INK3, anchor: 'middle', fw: 620 });
       g += txt(cx, cy + 10, T({ en: 'weeks → months', zh: '數週～數月' }), { fs: 15, fill: INK, anchor: 'middle', fw: 700 });
-      g += txt(0, 12, T({ en: 'Steps 2–4 now take hours. Steps 5–6 still take weeks — that asymmetry is the whole story of 2026.', zh: '步驟 2–4 現在只要數小時；步驟 5–6 仍要數週——這個不對稱就是 2026 年的全部故事。' }), { fs: 11.2, fill: INK3, fw: 600 });
+      g += txt(0, 12, T({ en: 'Steps 2–4 now take hours. Steps 5–6 still take weeks, and that asymmetry defined 2026.', zh: '步驟 2–4 現在只要數小時；步驟 5–6 仍要數週，而這個不對稱定義了 2026 年。' }), { fs: 11.2, fill: INK3, fw: 600 });
       return svg(W, H, g);
     }
     var yy = 22;
@@ -510,7 +510,7 @@
       g += el('rect', { x: padL, y: y - 7, width: bw, height: 14, rx: 4, fill: i === 4 ? '#104281' : C.seq[2 + i * 2], 'data-tip': '<b>' + esc(T(it.l)) + '</b>≈ 10^' + it.e });
       g += txt(padL + bw + 7, y, '10' + String(it.e).replace('.', '·'), { fs: 11, fill: INK, bl: 'central', fw: 650, tab: 1 });
     });
-    g += txt(0, 10, T({ en: 'Bars are linear in the exponent — each unit is a factor of ten', zh: '橫軸為「指數」的線性尺度——每一格差十倍' }), { fs: 10.8, fill: INK3, fw: 600 });
+    g += txt(0, 10, T({ en: 'Bars are linear in the exponent, so each unit is a factor of ten', zh: '橫軸為「指數」的線性尺度，每一格差十倍' }), { fs: 10.8, fill: INK3, fw: 600 });
     g += txt(padL, 142, T({ en: 'Design is not search. The space is far too large to search; the model has to put you in the right neighbourhood first.', zh: '設計不是搜尋。空間太大無法搜尋；模型必須先把你放進正確的鄰域。' }), { fs: 10.6, fill: INK3 });
     return svg(W, H, g);
   }

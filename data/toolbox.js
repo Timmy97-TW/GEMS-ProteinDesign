@@ -154,7 +154,7 @@
               { label: { en: 'ESMFold refold check', zh: 'ESMFold 重摺疊檢查' }, v: 6, color: '#1baf7a' },
               { label: { en: 'ColabFold, typical single domain', zh: 'ColabFold，典型單結構域' }, v: 12, color: '#1baf7a' },
               { label: { en: 'Boltz-2 structure + affinity', zh: 'Boltz-2 結構 + 親和力' }, v: 14, color: '#eda100', note: { en: 'reported 2–10 min on a free T4', zh: '據報在免費 T4 上 2–10 分鐘' } },
-              { label: { en: '— free Colab T4 ceiling —', zh: '— 免費 Colab T4 上限 —' }, v: 16, color: '#8792A3' },
+              { label: { en: '(free Colab T4 ceiling)', zh: '（免費 Colab T4 上限）' }, v: 16, color: '#8792A3' },
               { label: { en: 'BindCraft, as the README recommends', zh: 'BindCraft，依 README 建議' }, v: 32, color: '#e34948', note: { en: 'twice the free tier', zh: '免費層的兩倍' } },
               { label: { en: 'RFdiffusion at thousands-of-backbones scale', zh: 'RFdiffusion，數千條主鏈規模' }, v: 40, color: '#e34948', note: { en: 'needs sustained cluster time', zh: '需要持續的叢集時數' } }
             ],

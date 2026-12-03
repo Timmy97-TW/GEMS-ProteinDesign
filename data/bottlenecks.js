@@ -200,7 +200,7 @@
               { label: { en: 'DNA for one 300-residue design', zh: '一個 300 殘基設計的 DNA' }, v: 140, color: '#2a78d6', note: { en: 'range $63–225 at 2026 prices', zh: '2026 年價格區間 63–225 美元' } },
               { label: { en: 'Outsourced testing, per design', zh: '委外測試，每個設計' }, v: 200, color: '#eb6834', note: { en: '$150–250, about 3 weeks', zh: '150–250 美元，約三週' } },
               { label: { en: 'Frontier closed-loop, per design', zh: '前沿閉環平台，每個設計' }, v: 87, color: '#1baf7a', note: { en: '~9 h per data point, one platform', zh: '每個資料點約 9 小時，單一平台' } },
-              { label: { en: 'DNA for twenty 300-residue designs', zh: '二十個 300 殘基設計的 DNA' }, v: 2800, color: '#2a78d6', note: { en: '$1,300–4,500 — a student-team budget', zh: '1,300–4,500 美元——學生團隊的預算量級' } },
+              { label: { en: 'DNA for twenty 300-residue designs', zh: '二十個 300 殘基設計的 DNA' }, v: 2800, color: '#2a78d6', note: { en: '$1,300–4,500, a student-team budget', zh: '1,300–4,500 美元，學生團隊的預算量級' } },
               { label: { en: 'Outsourced testing of twenty designs', zh: '二十個設計的委外測試' }, v: 4000, color: '#eb6834' }
             ],
             legend: [
@@ -233,7 +233,7 @@
               { label: { en: 'Public wet-lab binder negatives', zh: '公開的濕實驗結合蛋白陰性資料' }, v: 478000, color: '#eda100' },
               { label: { en: 'Public wet-lab binder positives', zh: '公開的濕實驗結合蛋白陽性資料' }, v: 1385, color: '#eb6834' },
               { label: { en: 'Openly characterised de novo monomer designs', zh: '公開表徵的從頭單體設計' }, v: 614, color: '#e34948', note: { en: 'a decade of published work', zh: '十年的已發表成果' } },
-              { label: { en: 'Public standard for failed designs', zh: '失敗設計的公開標準' }, v: 1, color: '#d03b3b', note: { en: 'none exists — shown at 1 so it is visible', zh: '不存在——畫成 1 只為讓它看得見' } }
+              { label: { en: 'Public standard for failed designs', zh: '失敗設計的公開標準' }, v: 1, color: '#d03b3b', note: { en: 'none exists; shown at 1 so it is visible', zh: '不存在；畫成 1 只為讓它看得見' } }
             ],
             caption: {
               en: '**A decade of published de novo monomer design produced 614 openly characterised designs**, and the curators had to reconstruct failures from paper text and exclude designs reporting no experimental outcome at all. Any model that tries to learn "will this design work" is learning from a few hundred examples with survivorship bias built in.',

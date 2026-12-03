@@ -111,7 +111,7 @@
             sub: { en: 'Horizontal axis is calendar 2024. Each bar spans from the event to the end of the year, so the reading order is left to right.', zh: '橫軸為 2024 年曆年。每一條從事件當日延伸到年底，因此閱讀順序是從左到右。' },
             opts: { min: 2024.3, max: 2025.0 },
             data: [
-              { label: { en: 'AlphaFold3 paper — no code, no weights', zh: 'AlphaFold3 論文——無程式碼、無權重' }, start: 2024.35, end: 2024.86, tone: 'r', note: { en: '8 May', zh: '5 月 8 日' } },
+              { label: { en: 'AlphaFold3 paper: no code, no weights', zh: 'AlphaFold3 論文：無程式碼、無權重' }, start: 2024.35, end: 2024.86, tone: 'r', note: { en: '8 May', zh: '5 月 8 日' } },
               { label: { en: 'Open letter, 650+ signatures in a week', zh: '公開信，一週 650+ 簽名' }, start: 2024.36, end: 2024.86, tone: 'a', note: { en: '11 May', zh: '5 月 11 日' } },
               { label: { en: 'Chai-1 released (Apache-2.0)', zh: 'Chai-1 釋出（Apache-2.0）' }, start: 2024.69, end: 2025.0, tone: 'g', note: { en: '9 Sep', zh: '9 月 9 日' } },
               { label: { en: 'AlphaFold3 code released, weights gated', zh: 'AlphaFold3 程式碼釋出，權重受限' }, start: 2024.86, end: 2025.0, tone: 'b', note: { en: '11 Nov', zh: '11 月 11 日' } },
@@ -207,7 +207,7 @@
               { label: { en: 'Best fully computational Kemp eliminase', zh: '最佳的純計算 Kemp 消去酶' }, v: 12700, color: '#2a78d6' },
               { label: { en: 'De novo Zn metallohydrolase', zh: '從頭設計鋅金屬水解酶' }, v: 16000, color: '#2a78d6' },
               { label: { en: 'Natural enzyme median (Bar-Even 2011)', zh: '天然酵素中位數（Bar-Even 2011）' }, v: 125000, color: '#1baf7a' },
-              { label: { en: 'De novo serine hydrolase (2025) — no evolution', zh: '從頭設計絲胺酸水解酶（2025）——未演化' }, v: 220000, color: '#2a78d6', note: { en: 'momi120-103: k_cat 0.057 s⁻¹, K_M 0.26 mM', zh: 'momi120-103：k_cat 0.057 s⁻¹、K_M 0.26 mM' } },
+              { label: { en: 'De novo serine hydrolase (2025), no evolution', zh: '從頭設計絲胺酸水解酶（2025），未演化' }, v: 220000, color: '#2a78d6', note: { en: 'momi120-103: k_cat 0.057 s⁻¹, K_M 0.26 mM', zh: 'momi120-103：k_cat 0.057 s⁻¹、K_M 0.26 mM' } },
               { label: { en: 'Natural acetylcholinesterase (diffusion-limited)', zh: '天然乙醯膽鹼酯酶（受擴散限制）' }, v: 100000000, color: '#1baf7a', note: { en: 'the physical ceiling', zh: '物理上限' } }
             ],
             legend: [{ c: '#2a78d6', n: { en: 'Designed (2025–26 best)', zh: '設計（2025–26 最佳）' } }, { c: '#e34948', n: { en: 'Designed (earlier / weaker)', zh: '設計（較早／較弱）' } }, { c: '#eb6834', n: { en: 'Designed + evolved', zh: '設計＋演化' } }, { c: '#1baf7a', n: { en: 'Natural', zh: '天然' } }],
